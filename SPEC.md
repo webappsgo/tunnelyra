@@ -156,3 +156,8 @@ requirements are defined by AI.md.
   performance and OS integration: <https://github.com/WireGuard/wireguard-go>.
 - These references explain the selected gateway boundary; they do not override
   AI.md's Go, static-binary, security, service, or container requirements.
+
+## App reset
+
+app_reset: true
+set_by: specification
